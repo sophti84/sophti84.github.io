@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-I studied mathematics and philosophy at the [University of Pennsylvania](https://www.upenn.edu). I am currently on leave to work as a Forward Deployed Software Engineer at [Palantir](palantir.com) in the US Government sector. Broadly, I am interested in the intersection of geopolitics and technology, as well as understanding the mechanisms behind human intelligence.
+I study mathematics and philosophy at the [University of Pennsylvania](https://www.upenn.edu), although I am currently on leave to work as a Forward Deployed Software Engineer at [Palantir](palantir.com) in the US Government sector. Broadly, I am interested in the intersection of geopolitics and technology, as well as understanding the mechanisms behind human intelligence.
 
 In a former life, I was quite involved in speech and debate. If you are a debater looking for resources, feel free to check out my past projects, [CircuitDebater](https://ld.circuitdebater.org/) and Women in Debate. I am currently a coach for the [Harker School](https://www.harker.org/), and I also teach in West Philadelphia schools through the [Netter Center](https://web.sas.upenn.edu/penn-cssp/).
 
